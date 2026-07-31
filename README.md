@@ -20,15 +20,15 @@ dart run aula1.dart
 
 
 ## Tecnologias Utilizadas
-    - Dart 
-    - GIT
-    - Terminal
-    - Visual Studio Code
-    - MarkDown
+- Dart
+- GIT
+- Terminal
+- Visual Studio Code
+- MarkDown
 
 ## o que aprendemos 
-    - documentação Dart 
-    - Criar o README.md
-    - Instalar o GIT
-    - Comandos em Dart
-    - Fork no GitHub
+- Documentação Dart 
+- Criar o README.md
+- Instalar o GIT
+- Comandos em Dart
+- Fork no GitHub
